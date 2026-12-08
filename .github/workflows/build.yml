@@ -1,5 +1,4 @@
-.github/workflows/build.yml
-name: Build Wind Client
+
 on:
   push:
   workflow_dispatch:
