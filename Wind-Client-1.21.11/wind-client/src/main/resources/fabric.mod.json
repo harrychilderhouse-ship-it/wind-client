@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "wind",
+  "version": "${version}",
+  "name": "Wind Client",
+  "description": "A lightweight modular utility client with a ClickGUI and HUD.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.wind.WindClient"]
+  },
+  "mixins": ["wind.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
